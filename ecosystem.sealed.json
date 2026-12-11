@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marine-event-ledger",
+  "iv": "Kvk_4Qe4t8yJpbux",
+  "authTag": "rAFvkuvHDn2YnCedIERCbQ",
+  "ciphertext": "IwLa3It63mT1d85WpaGrRgzfu5mgMrw_cD7gWFLy6cnhvDbZY3qP4q50MndPt07B_Ses9kHIjCEKGE3BUnuH98XdmC98ZCtu0i3HU252M7vhlCnHc4w8uulQ_CQLOuYv02sO1tGJcqrPmnSA-6kQuTo_2hfkceXhA8yQgTPDj6oRrNObs_fRbMxCGBugV4ZoghDlSzope1gBX1kCHIcAcJYUOw6jubKR6H-6N4jd0bpTnkfCAQhrg9xPaX1OPUaBNa3OjYxItSSBaF5qchaD_jYi3u9ciGJEmcCGpHiDc-gO1i1GvdNnv7Ersc4AQGJZxrHKfV7RdBRHqwztIH_4nnsu40aY7tPjxr76ckG62lNresNUkJpFg481TkwqqLQ9ngw7GfXmWe4ctkQxXML-dfvtTUuEJ-x9hxuSmSWg2vTzpO1AqaIOrb01Byj06BW5fO-qFjdiwfWrKS0ZRGoFliWJstGqSv8dy0luO0_DZAFW22WebUTLBYlGTLJOZ7T6NmsP8IjkjNt5adkboSegLA9ptYo7Qazs4z890NQ3zt9JH2PBOPvgTrnPfJc11w5swjQE-QgbiJLA3R_MTc-jW4-8UcTL1auSlxHmvf6e9l0Gf1ya6vv57_s4ReRCfmAqtt6RgQDAzX_u6T1N7p_XKISNDJlaDxDK2G7EgbL1STPftiUwEHgg6IcK3b7DDDCU5HjETTXHTwKBeMKg05LZ8O1nohGAhTE7CEiIOc60CrP_RgyqKYTaDyS8Nw",
+  "encryptedAt": "2026-12-11T09:36:17.801Z"
+}
